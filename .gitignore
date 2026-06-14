@@ -1,0 +1,39 @@
+## Visual Studio Build Outputs
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+.history/
+
+## Rider / JetBrains
+.idea/
+
+## Cấu hình ứng dụng và Bảo mật (Quan trọng)
+# Không được push file chứa mật khẩu, chuỗi kết nối (connection string) lên Git
+appsettings.Development.json
+appsettings.Production.json
+*.secrets.json
+
+## Web Compiler / Client-side packages (nếu có sử dụng LibMan, NPM, Webpack)
+node_modules/
+bower_components/
+wwwroot/lib/
+
+## Hệ điều hành
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
